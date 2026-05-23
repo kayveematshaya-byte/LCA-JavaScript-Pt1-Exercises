@@ -1,5 +1,5 @@
 //TODO: Create an empty array called colors
-let colors = [];colors
+let colors = [colors];colors
 
 //TODO: Add three colors to the array using push()
 colors.push("purple");purple
